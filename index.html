@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Sai Charan | Neurology Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                    lightbg: "#F0F7FF",  
+                    graybg: "#E1EFFE",  
+                    darktext: "#1E3A8A", 
+                    lighttext: "#3B82F6" 
+                    },
+                    fontFamily: {
+                        inter: ["Inter", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('bg.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .profile-oval {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid white;
+        }
+        .content-overlap {
+            position: relative;
+            z-index: 10;
+            margin-top: -100px;
+            background: white;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            color: #000000;
+            margin-bottom: 1rem;
+        }
+        .gallery-image {
+            transition: transform 0.3s ease;
+        }
+        .gallery-image:hover {
+            transform: scale(1.03);
+        }
+        .consultation-box {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('bg.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .blackkkk{
+            color: black;
+        }
+        @media (max-width: 768px) {
+            .hero-section {
+                background-attachment: scroll;
+            }
+        }
+    </style>
+</head>
+<body class="font-inter bg-lightbg text-darktext">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-darktext">Dr. Sai Charan</a>
+            <div class="hidden md:flex space-x-8 text-darktext font-medium">
+                <a href="#home" class="hover:text-gray-600 transition-colors">Home</a>
+                <a href="#services" class="hover:text-gray-600 transition-colors">Services</a>
+                <a href="#gallery" class="hover:text-gray-600 transition-colors">Gallery</a>
+                <a href="#about" class="hover:text-gray-600 transition-colors">About</a>
+                <a href="#contact" class="hover:text-gray-600 transition-colors">Contact</a>
+            </div>
+            <img src="image.png" alt="Dr. Sai Charan" class="profile-oval">
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section flex items-center justify-center text-center text-white pt-16">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Healing Hands, Caring Heart</h1>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto">Expert Neurology and Orthopedic care with 4+ years of dedicated service.</p>
+            <div class="mt-10">
+                <a href="#contact" class="bg-white text-darktext px-6 py-3 rounded-lg font-medium shadow-md hover:bg-gray-100 transition-colors inline-block mr-4">Contact Me</a>
+                <a href="#services" class="border border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-darktext transition-colors inline-block">My Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="content-overlap py-20 px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4">Services Offered</h2>
+            <p class="text-lighttext text-center max-w-2xl mx-auto mb-12">Comprehensive healthcare services with a focus on neurological and orthopedic conditions</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-brain service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Neurological Conditions</h3>
+                    <p class="text-lighttext">Comprehensive diagnosis and treatment of neurological disorders.</p>
+                </div>
+                
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-bone service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Ortho Conditions</h3>
+                    <p class="text-lighttext">Expert care for bone, joint, and muscle-related issues.</p>
+                </div>
+                
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-wheelchair service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Geriatric Rehabilitation</h3>
+                    <p class="text-lighttext">Personalized treatment plans for senior citizens' well-being.</p>
+                </div>
+                
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-baby service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Pediatric Care</h3>
+                    <p class="text-lighttext">Friendly and compassionate care for children of all ages.</p>
+                </div>
+                
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-heartbeat service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Cardio Conditions</h3>
+                    <p class="text-lighttext">Heart health monitoring, diagnosis, and rehabilitation services.</p>
+                </div>
+                
+                <div class="bg-graybg rounded-xl p-6 shadow hover:shadow-lg transition-shadow text-center">
+                    <i class="fas fa-running service-icon"></i>
+                    <h3 class="font-semibold text-xl mb-2">Sports Conditions</h3>
+                    <p class="text-lighttext">Injury prevention, treatment, and rehabilitation for athletes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-20 bg-white px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4">Hospital Environment</h2>
+            <p class="text-lighttext text-center max-w-2xl mx-auto mb-12">Modern facilities and a comfortable healing environment</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="bg-graybg rounded-lg overflow-hidden shadow hover:shadow-lg gallery-image">
+                    <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="w-full h-48 object-cover" alt="Hospital Facility">
+                </div>
+                <div class="bg-graybg rounded-lg overflow-hidden shadow hover:shadow-lg gallery-image">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="w-full h-48 object-cover" alt="Medical Equipment">
+                </div>
+                <div class="bg-graybg rounded-lg overflow-hidden shadow hover:shadow-lg gallery-image">
+                    <img src="https://images.unsplash.com/photo-1599045118108-bf9954418b76?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="w-full h-48 object-cover" alt="Therapy Session">
+                </div>
+                <div class="bg-graybg rounded-lg overflow-hidden shadow hover:shadow-lg gallery-image">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" class="w-full h-48 object-cover" alt="Medical Consultation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 px-6 bg-graybg">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <img src="image.png" class="rounded-lg shadow-xl w-full h-[50%] object-cover" alt="Dr. Sai Charan">
+            </div>
+            <div class="md:w-1/2 md:pl-12">
+                <h2 class="text-3xl font-bold mb-6">About Dr. Sai Charan</h2>
+                <p class="mb-4 text-lighttext">BPT, MPT (Neurology) with 4 years of experience treating neurological, orthopedic, geriatric, pediatric, sports, and cardiology cases.</p>
+                <p class="mb-4 text-lighttext">Languages: Telugu, English, Hindi</p>
+                <p class="mb-6 text-lighttext">Service Area: Suncity, Bandlaguda Jagir, Kalimandir, Kismathpur, Narsingi, Langerhouse</p>
+                <div class="flex flex-wrap gap-4">
+                    <span class="bg-white px-4 py-2 rounded-lg shadow text-lighttext">4+ Years Experience</span>
+                    <span class="bg-white px-4 py-2 rounded-lg shadow text-lighttext">MPT Neurology</span>
+                    <span class="bg-white px-4 py-2 rounded-lg shadow text-lighttext">Trusted Physiotherapist</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-white px-6">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-4">Contact</h2>
+            <p class="text-lighttext text-center max-w-xl mx-auto mb-12">Reach out for consultation or questions</p>
+            
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="md:w-1/2 bg-graybg p-8 rounded-lg shadow">
+                    <h3 class="text-xl font-semibold mb-6">Get In Touch</h3>
+                    <div class="space-y-4">
+                        <p class="flex items-center"><i class="fas fa-phone text-lighttext mr-3"></i> +91 9550836548</p>
+                        <p class="flex items-center"><i class="fas fa-envelope text-lighttext mr-3"></i> dubasisaicharan@gmail.com</p>
+                        <p class="flex items-center"><i class="fas fa-map-marker-alt text-lighttext mr-3"></i> Suncity, Bandlaguda Jagir, Kalimandir, Kismathpur, Narsingi, Langerhouse</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 h-96 rounded-lg overflow-hidden shadow">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.533508268756!2d78.38062127504167!3d17.38504438350092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb93f47671f6d5%3A0x6a3d76ed9d1f68c6!2sBandlaguda%20Jagir%2C%20Hyderabad!5e0!3m2!1sen!2sin!4v1685555555555" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Consultation Section -->
+    <section class="consultation-box py-16 px-6 text-white">
+        <div class="container mx-auto max-w-4xl bg-white bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-2xl">
+            <h2 class="text-3xl font-bold text-center mb-6">Book a Consultation</h2>
+            <p class="text-center mb-8 max-w-2xl mx-auto">Schedule an appointment with Dr. Sai Charan for personalized medical care and treatment.</p>
+            
+            <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label for="name" class="block mb-2">Full Name</label>
+                    <input type="text" id="name" class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50" placeholder="Your Name">
+                </div>
+                <div>
+                    <label for="email" class="block mb-2">Email Address</label>
+                    <input type="email" id="email" class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50" placeholder="Your Email">
+                </div>
+                <div>
+                    <label for="phone" class="block mb-2">Phone Number</label>
+                    <input type="tel" id="phone" class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50" placeholder="Your Phone">
+                </div>
+                <div>
+                    <label for="service" class="block mb-2">Service Needed</label>
+                    <select id="service" class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50">
+                      <div class="blackkkk">
+                        <option value="">Select a Service</option>
+                        <option value="neurology">Neurological Conditions</option>
+                        <option value="ortho">Ortho Conditions</option>
+                        <option value="geriatric">Geriatric Rehabilitation</option>
+                        <option value="pediatric">Pediatric Care</option>
+                        <option value="cardio">Cardio Conditions</option>
+                        <option value="sports">Sports Conditions</option>
+                      </div>
+                    </select>
+                </div>
+                <div class="md:col-span-2">
+                    <label for="message" class="block mb-2">Message (Optional)</label>
+                    <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 border border-white border-opacity-30 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50" placeholder="Any additional information"></textarea>
+                </div>
+                <div class="md:col-span-2 text-center mt-4">
+                    <button type="submit" class="bg-white text-darktext px-8 py-3 rounded-lg font-medium hover:bg-opacity-90 transition-colors">Book Consultation</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darktext text-white py-8 text-center">
+        <div class="container mx-auto">
+            <p>&copy; 2025 Dr. Sai Charan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
